@@ -4,7 +4,7 @@
   "difficulty": 10,
   "timeLimit": null,
   "maxAttempts": 10,
-  "classic_mode": "ignore",
+  "classic_mode": "must_on_end",
   "startPoints": [
     {
       "x": 0,
